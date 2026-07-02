@@ -1,0 +1,55 @@
+.element {
+    width: 80px;
+    height: 90px;
+
+    padding: 6px;
+    box-sizing: border-box;
+
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+
+    background-color: #1f1f1f;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    cursor: pointer;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease;
+}
+
+.element:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
+    border-color: #4fc3f7;
+}
+
+.numero {
+    font-size: .7rem;
+    font-weight: 600;
+}
+
+.simbolo {
+    margin: 0;
+
+    text-align: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nome {
+    text-align: center;
+    font-size: .65rem;
+}
+
+.massa {
+    text-align: center;
+    font-size: .65rem;
+    opacity: .8;
+}
