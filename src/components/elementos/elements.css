@@ -1,26 +1,46 @@
+/* Container que centraliza a tabela na tela */
+.periodic-table-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #121212;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-x: auto; /* Garante scroll se a tela for menor que a tabela */
+}
+
+/* O Grid que organiza as coordenadas */
+.periodic-table-grid {
+    display: grid;
+    /* Cria 18 colunas fixas de 80px (largura do seu elemento) */
+    grid-template-columns: repeat(18, 80px);
+    /* Cria as linhas automáticas baseadas na altura do elemento */
+    grid-template-rows: repeat(7, 90px) 30px repeat(2, 90px); 
+    /* Nota: A linha 8 tem 30px apenas para servir de espaçador para as linhas 9 e 10 */
+    
+    gap: 8px; /* Espaço entre cada elemento químico */
+}
+
 .element {
     width: 80px;
     height: 90px;
-
     padding: 6px;
     box-sizing: border-box;
-
     border: 2px solid #ffffff;
     border-radius: 8px;
-
     background-color: #1f1f1f;
     color: #ffffff;
-
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-
     cursor: pointer;
-
     transition:
         transform .2s ease,
         box-shadow .2s ease,
         border-color .2s ease;
+    text-decoration: none;
 }
 
 .element:hover {
@@ -36,10 +56,8 @@
 
 .simbolo {
     margin: 0;
-
     text-align: center;
-
-    font-size: 2rem;
+    font-size: 1.6rem; 
     font-weight: bold;
 }
 

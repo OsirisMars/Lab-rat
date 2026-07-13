@@ -1,10 +1,10 @@
-import Home from './pages/Home';
+import PeriodicTable from './pages/PeriodicTable';
 import './/App.css'
 
 function App() {
   return (
     <div>
-      <Home/>
+      <PeriodicTable/>
     </div>
   );
 }
