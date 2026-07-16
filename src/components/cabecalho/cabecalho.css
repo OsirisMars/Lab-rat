@@ -1,0 +1,14 @@
+.cabeca{
+    background-color: #090824;
+    display: flex;
+}
+.opcao{
+    justify-content: space-around;
+    display: flex;
+    color:cornsilk;
+    gap: 24px;
+    list-style: none;
+}
+h1{
+    color: snow;
+}
